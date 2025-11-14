@@ -1,0 +1,26 @@
+.profile-container {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  width: 220px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.profile-info {
+  font-size: 18px;
+  min-width: 280px;
+  color: #334155;
+}
+
+.profile-title {
+  font-size: 26px;
+  color: #1e293b;
+  margin-bottom: 15px;
+}

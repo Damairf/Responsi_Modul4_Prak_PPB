@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #0f172a;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HOME */
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.left {
+  flex: 1;
+  min-width: 260px;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  min-width: 260px;
+}
+
+.photo-box {
+  width: 180px;
+  height: 240px;
+  border: 2px dashed #475569;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* PORTFOLIO */
+.portfolio-container {
+  padding: 30px;
+}
+
+.portfolio-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.portfolio-card {
+  width: 150px;
+  height: 200px;
+  border: 2px dashed #475569;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* PROFILE */
+.profile-container {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  width: 150px;
+  height: 200px;
+  border: 2px dashed #475569;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-info {
+  min-width: 260px;
+}
